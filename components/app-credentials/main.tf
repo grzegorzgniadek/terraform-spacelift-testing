@@ -49,7 +49,7 @@ module "password" {
   source   = "../../modules/random-password"
   for_each = var.users
 
-  name        = "${local.prefix}-${each.key}"
+  name        = "${local.prefix}-${each.key}-test12345"
   length      = var.password_length
   special     = each.key != "readonly"
   rotation_id = var.rotation_id
